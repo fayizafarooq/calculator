@@ -1,0 +1,97 @@
+body{
+  margin: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-color: hsl(0, 0%, 50%);
+}
+h1{
+  font-size: 3rem;
+  color: white;
+  text-align: center;
+}
+#calculator{
+  font-family: Arial, Helvetica, sans-serif;
+  max-width: 500px;
+  background-color: hsl(0, 0%, 10%);
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+#display{
+  margin: 20px;
+  width: 90%;
+  font-size: 4rem;
+  text-align: left;
+  border: none;
+  border-radius: 10px ;
+  background-color: hsl(0, 0%, 20%);
+  color: white;
+}
+
+#keys{
+  display: grid;
+  grid-template-columns: repeat(4,1fr);
+  gap: 10px;
+  padding-left: 25px;
+  padding-bottom: 25px;
+  padding-top: 25px;
+}
+
+button{
+  width: 75px;
+  height: 75px;
+  border-radius: 50px;
+  border: none;
+  font-size: 2rem;
+  font-weight: bold;
+  color: white;
+  background-color: hsl(0, 0%, 30%);
+  box-shadow: 0 4px 6px rgba(0,0,0,0.5);
+  cursor: pointer;
+}
+/* .zero{
+  grid-column: span 2;
+  width: 200px;
+  border-radius: 40px;
+} */
+.percent, .toggle, .clear{
+  background-color:  hsl(0, 0%, 66%);
+  color: hsl(0, 0%, 15%);
+}
+.operator{
+  background-color: hsl(35, 100%, 50%);
+}
+button:hover{
+  background-color: hsl(0, 0%, 40%);
+}
+button:active{
+  background-color: hsl(0, 0%, 50%);
+}
+.operator:hover{
+  background-color: hsl(35, 100%, 60%);
+}
+.operator:active{
+  background-color: hsl(35, 100%, 70%);
+}
+.percent:hover, .toggle:hover, .clear:hover{
+  background-color:  hsl(0, 0%, 80%);
+}
+.percent:active, .toggle:active, .clear:active{
+  background-color:  hsl(0, 0%, 90%);
+}
+@media (max-width:650px){
+  #calculator{
+    width: 400px;
+  }
+  button{
+    width: 65px;
+    height: 65px;
+    font-size: 1.5rem;
+  }
+  /* .zero{
+    width: 150px;
+  } */
+}
+
